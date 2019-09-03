@@ -15,7 +15,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-## `Chirps`
+## `Pics`
 
 | column name |	data type |	details |
 | -------------   |:-------------:| -------------------------:|
