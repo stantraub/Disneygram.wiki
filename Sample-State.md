@@ -1,3 +1,4 @@
+```javascript
 {
     entities: {
         pics: {
@@ -60,3 +61,4 @@
   },
     session: { currentUserId: 25 }
 }
+```
