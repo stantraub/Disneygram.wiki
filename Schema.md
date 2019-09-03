@@ -37,6 +37,7 @@
 | `pic_id`           | string        | not null, indexed, unique |
 | `created_at`	  | datetime	  | not null                  |
 | `updated_at`	  | datetime	  | not null                  |
-user_id references users
-pic_id references pics
-index on [:pic_id, :user_id], unique: true
+
+*user_id references users
+*pic_id references pics
+*index on [:pic_id, :user_id], unique: true
