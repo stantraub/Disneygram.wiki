@@ -1,6 +1,6 @@
 # Database Schema
 
-## Users
+## `Users`
 | Column Name     | Data Type     | Details                   |
 | -------------   |:-------------:| -------------------------:|
 | `id`              | integer       | not null, primary key     |
@@ -15,7 +15,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-## Chirps
+## `Chirps`
 
 | column name |	data type |	details |
 | -------------   |:-------------:| -------------------------:|
@@ -28,7 +28,7 @@
 *author_id references users
 *index on author_id
 
-## Likes
+## `Likes`
 
 | column name |	data type |	details |
 | -------------   |:-------------:| -------------------------:|
