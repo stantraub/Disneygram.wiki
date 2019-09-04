@@ -25,7 +25,7 @@ Users can comment on others' posts
 
 ## 7. Production README
 
-# *BONUS FEATURES*
+# **BONUS FEATURES**
 
 ## 8. Direct messaging
 Users can send private messages to one another.
