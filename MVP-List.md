@@ -4,11 +4,11 @@ Disneygram, an Instagram clone, is a social media application that lets users fr
 ## 1. Hosting on Heroku 
 
 ## 2. New account creation, login, and guest/demo login 
--Users can sign up, sign in, log out
+Users can sign up, sign in, log out
 
--Users can use a demo login to try the site
+Users can use a demo login to try the site
 
--Users can't use certain features without logging in (posting pics & adding likes)
+Users can't use certain features without logging in (posting pics & adding likes)
 
 ## 3. Pics
 Logged in users can post pics
