@@ -1,4 +1,5 @@
 # MVP List
+Disneygram, an Instagram clone, is a social media application that lets users from the Disney universe publicly share pictures that can be viewed, liked, and commented on by other users.
 
 ## 1. Hosting on Heroku 
 
