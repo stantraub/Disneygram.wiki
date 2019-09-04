@@ -22,7 +22,7 @@
 | `id`              | integer       | not null, primary key     |
 | `body`        | string        | not null, indexed, unique |
 | `location???`        | string        |  |
-| `author_id`           | string        | not null, indexed, unique |
+| `author_id`           | integer        | not null, indexed, unique |
 | `created_at`	  | datetime	  | not null                  |
 | `updated_at`	  | datetime	  | not null                  |
 
@@ -34,8 +34,8 @@
 | column name |	data type |	details |
 | -------------   |:-------------:| -------------------------:|
 | `id`              | integer       | not null, primary key     |
-| `user_id`        | string        | not null, indexed, unique |
-| `pic_id`           | string        | not null, indexed, unique |
+| `user_id`        | integer        | not null, indexed, unique |
+| `pic_id`           | integer        | not null, indexed, unique |
 | `created_at`	  | datetime	  | not null                  |
 | `updated_at`	  | datetime	  | not null                  |
 
@@ -49,9 +49,11 @@
 | -------------   |:-------------:| -------------------------:|
 | `id`              | integer       | not null, primary key     |
 | `body`        | string        | not null, indexed, unique |
-| `author_id`           | string        | not null, indexed, unique |
+| `author_id`           | integer        | not null, indexed, unique |
+| `pic_id`           | integer        | not null, indexed, unique |
 | `created_at`	  | datetime	  | not null                  |
 | `updated_at`	  | datetime	  | not null                  |
 
 * `author_id` references `users`
+* `pic_id` references `pics`
 * index on `author_id`
