@@ -23,7 +23,7 @@ Users can see pictures from users they are following on their Photo Feed.
 ## 6. Commenting on Posts
 Users can comment on others' posts
 
-## 7. Production README (04/13/2018, 0.5 days)
+## 7. Production README
 
 BONUS 
 
