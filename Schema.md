@@ -21,6 +21,7 @@
 | -------------   |:-------------:| -------------------------:|
 | `id`              | integer       | not null, primary key     |
 | `body`        | string        | not null, indexed, unique |
+| `location???`        | string        |  |
 | `author_id`           | string        | not null, indexed, unique |
 | `created_at`	  | datetime	  | not null                  |
 | `updated_at`	  | datetime	  | not null                  |
