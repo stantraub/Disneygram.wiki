@@ -15,7 +15,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-### NOTE: User has many followers/following
+### NOTE: User has many followers/following (self-join)
 
 ## `Posts`
 
