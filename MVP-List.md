@@ -17,6 +17,8 @@ Disneygram, an Instagram clone, is a social media application that lets users fr
 
 * Logged in users can edit/update/delete pics
 
+* Create modal component when viewing a single photo
+
 ## 4. Likes 
 * Logged in users can 'like' pics
 * The like count is displayed for each pic
