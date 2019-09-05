@@ -1,6 +1,6 @@
 # Database Schema
 
-## `Users`
+## `users`
 | Column Name     | Data Type     | Details                   |
 | -------------   |:-------------:| -------------------------:|
 | `id`              | integer       | not null, primary key     |
@@ -17,7 +17,7 @@
 
 ### NOTE: User has many followers/following (self-join)
 
-## `Posts`
+## `posts`
 
 | column name |	data type |	details |
 | -------------   |:-------------:| -------------------------:|
@@ -31,7 +31,7 @@
 * `author_id` references `users`
 * index on `author_id`
 
-## `Likes`
+## `likes`
 
 | column name |	data type |	details |
 | -------------   |:-------------:| -------------------------:|
@@ -46,7 +46,7 @@
 * index on `[:post_id, :user_id], unique: true`
 * show first person in follower array that liked the photo
 
-## `Comments`
+## `comments`
 
 | column name |	data type |	details |
 | -------------   |:-------------:| -------------------------:|
