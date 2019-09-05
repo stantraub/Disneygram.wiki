@@ -38,5 +38,8 @@ Disneygram, an Instagram clone, is a social media application that lets users fr
 
 ## 9. Hashtags
 * Users can add hashtags to posts. If clicked, will show other posts using that same hashtag.
+
 ## 10. Location
 * Add location to photos with Google Maps API
+
+## 11. Stories
