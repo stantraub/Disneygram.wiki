@@ -5,20 +5,20 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users` - returns the user information of displayed chirps and for the User Search feature
+* `GET /api/users` - returns the user information of displayed pics and for the User Search feature
 * `POST /api/users` - sign up
 
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-### `chirps`
-* `GET /api/chirps` - returns relevant chirps (filtered by data/params)
-* `GET /api/chirps/:id` - returns chirp
-* `POST /api/chirps` - creates a chirp
-* `PATCH /api/chirps/:id` - edit a chirp
-* `DELETE /api/chirps/:id` - remove a chirp
+### `pics`
+* `GET /api/pics` - returns relevant pics (filtered by data/params)
+* `GET /api/pics/:id` - returns pic
+* `POST /api/pics` - posts a pic
+* `PATCH /api/pics/:id` - edit a pic
+* `DELETE /api/pics/:id` - remove a pic
 
 ### `likes`
-* `POST /api/chirps/:chirp_id/likes` - like a chirp
-* `DELETE /api/chirps/:chirp_id/likes` - unlike a chirp
+* `POST /api/pics/:pic_id/likes` - like a pic
+* `DELETE /api/pics/:pic_id/likes` - unlike a pic
