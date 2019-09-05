@@ -15,7 +15,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## `Pics`
+## `Posts`
 
 | column name |	data type |	details |
 | -------------   |:-------------:| -------------------------:|
@@ -35,13 +35,13 @@
 | -------------   |:-------------:| -------------------------:|
 | `id`              | integer       | not null, primary key     |
 | `user_id`        | integer        | not null, indexed, unique |
-| `pic_id`           | integer        | not null, indexed, unique |
+| `post_id`           | integer        | not null, indexed, unique |
 | `created_at`	  | datetime	  | not null                  |
 | `updated_at`	  | datetime	  | not null                  |
 
 * `user_id` references `users`
-* `pic_id` references `pics`
-* index on `[:pic_id, :user_id], unique: true`
+* `post_id` references `posts`
+* index on `[:post_id, :user_id], unique: true`
 
 ## `Comments`
 
@@ -50,10 +50,10 @@
 | `id`              | integer       | not null, primary key     |
 | `body`        | string        | not null, indexed, unique |
 | `author_id`           | integer        | not null, indexed, unique |
-| `pic_id`           | integer        | not null, indexed, unique |
+| `post_id`           | integer        | not null, indexed, unique |
 | `created_at`	  | datetime	  | not null                  |
 | `updated_at`	  | datetime	  | not null                  |
 
 * `author_id` references `users`
-* `pic_id` references `pics`
+* `post_id` references `posts`
 * index on `author_id`
