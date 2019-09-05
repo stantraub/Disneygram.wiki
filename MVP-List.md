@@ -1,16 +1,16 @@
 # MVP List
 Disneygram, an Instagram clone, is a social media application that lets users from the Disney universe publicly share pictures that can be viewed, liked, and commented on by other users.
 
-## 1. Hosting on Heroku (9/9, 0.5 Days )
+## 1. Hosting on Heroku (9/9/19, 0.5 Days)
 
-## 2. New account creation, login, and guest/demo login (9/9 - 9/10, 1.5 Days )
+## 2. New account creation, login, and guest/demo login (9/9/19, 1.5 Days)
 * Users can sign up, sign in, log out
 
 * Users can use a demo login to try the site
 
 * Users can't use certain features without logging in (posting pics & adding likes)
 
-## 3. Posts (9/11 - 9/12, 2 Days )
+## 3. Posts (9/11/19, 2 Days)
 * Logged in users can post posts
 
 * Users can view posts
@@ -20,17 +20,17 @@ Disneygram, an Instagram clone, is a social media application that lets users fr
 
 * Create modal component when viewing a single post
 
-## 4. Likes (9/13 - 9/14, 2 Days)
+## 4. Likes (9/13/19, 2 Days)
 * Logged in users can 'like' pics
 * The like count is displayed for each pic
 
-## 5. Following & Photo Feed (9/15 - 9/16, 2 Days)
+## 5. Following & Photo Feed (9/15/19, 2 Days)
 * Users can see pictures from users they are following on their Photo Feed.
 
-## 6. Commenting on Posts (9/17)
+## 6. Commenting on Posts (9/17/19, 1.5 Days)
 * Users can comment on others' posts
 
-## 7. Production README: (9/18, 0.5 Days)
+## 7. Production README (9/18/19, 0.5 Days)
 
 # **BONUS FEATURES**
 
