@@ -44,7 +44,7 @@
 * `user_id` references `users`
 * `post_id` references `posts`
 * index on `[:post_id, :user_id], unique: true`
-* show first person in follower array that like the photo
+* show first person in follower array that liked the photo
 
 ## `Comments`
 
