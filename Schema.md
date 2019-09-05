@@ -24,7 +24,7 @@
 | `id`              | integer       | not null, primary key     |
 | `body`        | string        | not null, indexed, unique |
 | `location???`        | string        |  |
-| `author_id`           | integer        | not null, indexed, unique |
+| `author_id`           | integer        | not null, indexed |
 | `created_at`	  | datetime	  | not null                  |
 | `updated_at`	  | datetime	  | not null                  |
 
@@ -51,8 +51,8 @@
 | column name |	data type |	details |
 | -------------   |:-------------:| -------------------------:|
 | `id`              | integer       | not null, primary key     |
-| `body`        | string        | not null, indexed, unique |
-| `author_id`           | integer        | not null, indexed, unique |
+| `body`        | string        | not null, indexed |
+| `author_id`           | integer        | not null, indexed |
 | `post_id`           | integer        | not null, indexed, unique |
 | `created_at`	  | datetime	  | not null                  |
 | `updated_at`	  | datetime	  | not null                  |
