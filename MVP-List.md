@@ -11,7 +11,7 @@ Disneygram, an Instagram clone, is a social media application that lets users fr
 * Users can't use certain features without logging in (posting pics & adding likes)
 
 ### 3. Posts (9/11/19, 2 Days)
-* Logged in users can post posts
+* Logged in users can create posts
 
 * Users can view posts
   * Users can choose between grid or single-post view
@@ -21,8 +21,10 @@ Disneygram, an Instagram clone, is a social media application that lets users fr
 * Create modal component when viewing a single post
 
 ### 4. Likes (9/13/19, 2 Days)
-* Logged in users can 'like' post
+* Logged in users can 'like' and 'unlike' posts
 * The like count is displayed for each post
+* Logged in users can 'like' and 'unlike' comments
+* A like count is displayed on each comment
 
 ### 5. Following & Photo Feed (9/15/19, 2 Days)
 * Users can see and index page of posts from users they are following on their Photo Feed.
