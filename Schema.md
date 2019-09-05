@@ -15,6 +15,9 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
+### Associations
+
+
 ### NOTE: User has many followers/following (self-join)
 
 ## `posts`
