@@ -51,9 +51,9 @@
 | column name |	data type |	details |
 | -------------   |:-------------:| -------------------------:|
 | `id`              | integer       | not null, primary key     |
-| `body`        | string        | not null, indexed |
+| `body`        | string        | not null |
 | `author_id`           | integer        | not null, indexed |
-| `post_id`           | integer        | not null, indexed, unique |
+| `post_id`           | integer        | not null, indexed |
 | `created_at`	  | datetime	  | not null                  |
 | `updated_at`	  | datetime	  | not null                  |
 
