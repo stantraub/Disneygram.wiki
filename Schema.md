@@ -15,6 +15,8 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
+### NOTE: User has many followers/following
+
 ## `Posts`
 
 | column name |	data type |	details |
