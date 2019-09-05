@@ -28,6 +28,7 @@ Disneygram, an Instagram clone, is a social media application that lets users fr
 
 ### 5. Following & Photo Feed (9/15/19, 2 Days)
 * Users can see and index page of posts from users they are following on their Photo Feed.
+* Posts on Photo Feed will be ordered by most recently uploaded photos.
 * Users can 'follow' and 'unfollow' other users
 * Users have a count of followers/following displayed on their profile
 * Users can see a list of their followers/following
