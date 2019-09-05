@@ -1,1 +1,1 @@
-Welcome to the Instagram wiki!
+Welcome to the Disneygram wiki!
