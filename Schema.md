@@ -22,7 +22,7 @@
 | column name |	data type |	details |
 | -------------   |:-------------:| -------------------------:|
 | `id`              | integer       | not null, primary key     |
-| `body`        | string        | not null, indexed, unique |
+| `body`        | string        | not null |
 | `location???`        | string        |  |
 | `author_id`           | integer        | not null, indexed |
 | `created_at`	  | datetime	  | not null                  |
