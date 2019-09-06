@@ -9,10 +9,10 @@
 The following routes, defined in App, will render components between NavBar and Footer.
 
 * `/`
-  If user is logged in, will show Photo Feed
+  * If user is logged in, will show Photo Feed
     * `PostIndex`
        * `PostIndexItem`
-  If logged out, will show Sign Up/Login Form
+  * If logged out, will show Sign Up/Login Form
 * `/Login`
   * `SessionForm`
 * `/Signup`
