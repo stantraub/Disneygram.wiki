@@ -13,9 +13,9 @@ The following routes, defined in App, will render components between NavBar and 
     * `PostIndex`
        * `PostIndexItem`
   * If logged out, will show Sign Up/Login Form
-* `/Login`
+* `/login`
   * `SessionForm`
-* `/Signup`
+* `/signup`
   * `SessionForm`
 * `/feed`
   * `PostIndex`
