@@ -1,5 +1,7 @@
 # Database Schema
 
+***
+
 ## `users`
 | Column Name     | Data Type     | Details                   |
 | -------------   |:-------------:| -------------------------:|
@@ -22,6 +24,9 @@
 * `user` `has_many follows`
 * `user` `has_many followers`
 
+***
+
+
 ### NOTE: User has many followers/following (self-join)
 
 ## `posts`
@@ -43,6 +48,9 @@
 * `post` `has_many comments`
 * `post` `has_many likes`
 
+***
+
+
 ## `likes`
 
 | column name |	data type |	details |
@@ -62,6 +70,9 @@
 * `like` `belongs to` a `user`
 * `like` `belongs to` a `comment`
 * `like` `belongs to` a `post`
+
+***
+
 
 ## `comments`
 
