@@ -5,6 +5,7 @@
       1: {
         id: 1,
         body: "Vacation in Europe!",
+        location: "Croatia",
         authorId: 11,
         userHasLiked: 0,
         numLikes: 12,
@@ -12,6 +13,7 @@
       2: {
         id: 2,
         body: "I can't wait for summer!",
+        location: "San Francisco",
         authorId: 25,
         userHasLiked: 1,
         numLikes: 0,
@@ -19,6 +21,7 @@
       3: {
         id: 3,
         body: "Newly Renovated Death Star!!",
+        location: "Death Star",
         authorId: 11,
         userHasLiked: 1,
         numLikes: 4,
