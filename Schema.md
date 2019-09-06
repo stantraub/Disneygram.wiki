@@ -16,7 +16,11 @@
 * index on `session_token, unique: true`
 
 ### Associations
-
+`user` `has_many posts`
+`user` `has_many comments`
+`user` `has_many likes`
+`user` `has_many follows`
+`user` `has_many followers`
 
 ### NOTE: User has many followers/following (self-join)
 
@@ -34,6 +38,11 @@
 * `author_id` references `users`
 * index on `author_id`
 
+### Associations
+`post` `belongs to` a `user`
+`post` `has_many comments`
+`post` `has_many likes`
+
 ## `likes`
 
 | column name |	data type |	details |
@@ -49,6 +58,11 @@
 * index on `[:post_id, :user_id], unique: true`
 * show first person in follower array that liked the photo
 
+### Associations
+`like` `belongs to` a `user`
+`like` `belongs to` a `comment`
+`like` `belongs to` a `post`
+
 ## `comments`
 
 | column name |	data type |	details |
@@ -63,3 +77,8 @@
 * `author_id` references `users`
 * `post_id` references `posts`
 * index on `author_id`
+
+### Associations
+`comment` `belongs to` a `user`
+`comment` `belongs to` a `post`
+`comment` `has_many likes`
