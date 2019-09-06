@@ -21,8 +21,8 @@
 * `user` `has_many comments`
 * `user` `has_many likes`
 * `user` `has_many follows`
-* `user` `has_many followers`
-### NOTE: User has many followers/following (self-join)
+* `user` `has_many followers through follows`
+
 ***
 
 ## `posts`
@@ -32,7 +32,7 @@
 | `id`              | integer       | not null, primary key     |
 | `body`        | string        | not null |
 | `location`(BONUS)        | string        |  |
-| `author_id`           | integer        | not null, indexed |
+| `author_id`           | integer        | not null, foreign key, indexed |
 | `created_at`	  | datetime	  | not null                  |
 | `updated_at`	  | datetime	  | not null                  |
 
@@ -52,8 +52,8 @@
 | column name |	data type |	details |
 | -------------   |:-------------:| -------------------------:|
 | `id`              | integer       | not null, primary key     |
-| `user_id`        | integer        | not null, indexed, unique with `post_id` |
-| `post_id`           | integer        | not null, indexed, unique with `user_id` |
+| `user_id`        | integer        | not null, foreign_key, indexed |
+| `post_id`           | integer        | not null, foreign_key, indexed |
 | `created_at`	  | datetime	  | not null                  |
 | `updated_at`	  | datetime	  | not null                  |
 
