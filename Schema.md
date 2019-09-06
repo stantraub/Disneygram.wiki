@@ -95,7 +95,7 @@
 | column name |	data type |	details |
 | -------------   |:-------------:| -------------------------:|
 | `id`              | integer       | not null, primary key     |
-| `follower_id`     | integer      | not null, foreign key |
+| `follower_id`     | integer      | not null, foreign key, indexed |
 | `following_id`    | integer   | not null, foreign key, indexed |
 | `created_at`	  | datetime	  | not null                  |
 | `updated_at`	  | datetime	  | not null                  |
@@ -103,6 +103,7 @@
 * `follower_id` references `users` (logged in user)
 * `following_id` references `users` (user that current wants to follow)
 *  index on `[:following_id, :user_id], unique: true`
+*  index on `follower_id`
 
 ### Associations
 * `follow` `belongs to` a `follower`
