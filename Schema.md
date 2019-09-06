@@ -22,11 +22,8 @@
 * `user` `has_many likes`
 * `user` `has_many follows`
 * `user` `has_many followers`
-
-***
-
-
 ### NOTE: User has many followers/following (self-join)
+***
 
 ## `posts`
 
