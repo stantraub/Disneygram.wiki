@@ -1,64 +1,82 @@
 ```javascript
 {
-    entities: {
-        pics: {
-            1: {
-                id: 1,
-                    body: "Vacation in Europe!",
-                        authorId: 11
+  entities: {
+    posts: {
+      1: {
+        id: 1,
+        body: "Vacation in Europe!",
+        authorId: 11,
+        userHasLiked: 0,
+        numLikes: 12,
+      },
+      2: {
+        id: 2,
+        body: "I can't wait for summer!",
+        authorId: 25,
+        userHasLiked: 1,
+        numLikes: 0,
+      },
+      3: {
+        id: 3,
+        body: "Newly Renovated Death Star!!",
+        authorId: 11,
+        userHasLiked: 1,
+        numLikes: 4,
       }
-        },
-        comments: {
-            1: {
-                id: 1,
-                    body: "Nice pic bro!!",
-                        authorId: 11,
+    },
+    comments: {
+      1: {
+        id: 1,
+        body: "Nice pic bro!!",
+        authorId: 11,
+        picId: 2,
       },
-            2: {
-                id: 2,
-                    body: "Where was this!!?",
-                        authorId: 25,
+      2: {
+        id: 2,
+        body: "Where was this!!?",
+        authorId: 25,
+        picId: 12,
       },
-            3: {
-                id: 3,
-                    body: "LOL",
-                        authorId: 11,
+      3: {
+        id: 3,
+        body: "LOL",
+        authorId: 11,
+        picId: 5,
       }
-        },
-        users: {
-            11: {
-                id: 11,
-                    username: "1337Hacker",
-                        authoredIds: [1, 3],        
-      },
-            25: {
-                id: 25,
-                    username: "CodeLover",
-                        authoredIds: [2]
-            }
-        },
-        PicLikes: {
-            10: {
-                likerId: 11,
-                    PicId: 1,
-      },
-            11: {
-                likerId: 25,
-                    PicId: 1,
-      },
-            12: {
-                likerId: 25,
-                    PicId: 3,
-      },
-        }
     },
-    ui: {
-        loading: true / false
+    users: {
+      11: {
+        id: 11,
+        username: "Olaf",
+      },
+      25: {
+        id: 25,
+        username: "Moana",
+      }
     },
-    errors: {
-        login: ["Incorrect username/password combination"],
-            PicForm: ["Picture can't be empty"],
+    postLikes: {
+      10: {
+        likerId: 11,
+        postId: 1,
+      },
+      11: {
+        likerId: 25,
+        postId: 1,
+      },
+      12: {
+        likerId: 25,
+        postId: 3,
+      },
+    }
   },
-    session: { currentUserId: 25 }
+  ui: {
+    loading: true / false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    PostForm: ["Post body cannot be blank"],
+    CommentForm: ["Comment cannot be blank"]
+  },
+  session: { currentUserId: 25 }
 }
 ```
