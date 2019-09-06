@@ -30,7 +30,7 @@
 | -------------   |:-------------:| -------------------------:|
 | `id`              | integer       | not null, primary key     |
 | `body`        | string        | not null |
-| `location???`        | string        |  |
+| `location`(BONUS)        | string        |  |
 | `author_id`           | integer        | not null, indexed |
 | `created_at`	  | datetime	  | not null                  |
 | `updated_at`	  | datetime	  | not null                  |
@@ -48,8 +48,8 @@
 | column name |	data type |	details |
 | -------------   |:-------------:| -------------------------:|
 | `id`              | integer       | not null, primary key     |
-| `user_id`        | integer        | not null, indexed, unique |
-| `post_id`           | integer        | not null, indexed, unique |
+| `user_id`        | integer        | not null, indexed, unique with post_id |
+| `post_id`           | integer        | not null, indexed, unique with user_id |
 | `created_at`	  | datetime	  | not null                  |
 | `updated_at`	  | datetime	  | not null                  |
 
