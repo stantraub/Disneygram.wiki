@@ -76,8 +76,8 @@
 | -------------   |:-------------:| -------------------------:|
 | `id`              | integer       | not null, primary key     |
 | `body`        | string        | not null |
-| `author_id`           | integer        | not null, indexed |
-| `post_id`           | integer        | not null, indexed |
+| `author_id`           | integer        | not null, foreign key, indexed |
+| `post_id`           | integer        | not null, foreign key, indexed |
 | `created_at`	  | datetime	  | not null                  |
 | `updated_at`	  | datetime	  | not null                  |
 
