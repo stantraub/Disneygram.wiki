@@ -29,19 +29,19 @@
         id: 1,
         body: "Nice pic bro!!",
         authorId: 11,
-        picId: 2,
+        postId: 2,
       },
       2: {
         id: 2,
         body: "Where was this!!?",
         authorId: 25,
-        picId: 12,
+        postId: 12,
       },
       3: {
         id: 3,
         body: "LOL",
         authorId: 11,
-        picId: 5,
+        postId: 5,
       }
     },
     users: {
