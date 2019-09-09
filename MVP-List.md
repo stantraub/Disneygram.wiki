@@ -51,3 +51,9 @@ Disneygram, an Instagram clone, is a social media application that lets users fr
 * Add location to photos with Google Maps API
 
 ### 11. Stories
+
+### 12. Dark Mode
+
+### 13. Mobile Responsive
+
+### 14. Notifications for Likes on Posts
