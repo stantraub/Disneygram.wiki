@@ -21,7 +21,7 @@
 * `user` `has_many comments`
 * `user` `has_many likes`
 * `user` `has_many follows`
-* `user` `has_many followers through follows`
+* `user` `has_many followers`
 
 ***
 
