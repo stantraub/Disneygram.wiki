@@ -105,7 +105,7 @@
 
 * `follower_id` references `users` (logged in user)
 * `following_id` references `users` (user that current wants to follow)
-*  index on `[:following_id, :user_id], unique: true`
+*  index on `[:following_id, :follower_id], unique: true`
 *  index on `follower_id`
 
 ### Associations
