@@ -84,6 +84,7 @@
 * `author_id` references `users`
 * `post_id` references `posts`
 * index on `author_id`
+* index on `post_id`
 
 ### Associations
 * `comment` `belongs to` a `user`
