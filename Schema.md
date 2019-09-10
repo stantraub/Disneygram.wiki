@@ -54,6 +54,7 @@
 | `id`              | integer       | not null, primary key     |
 | `user_id`        | integer        | not null, foreign key, indexed |
 | `post_id`           | integer        | not null, foreign key, indexed |
+| `comment_id`           | integer        | not null, foreign key, indexed |
 | `created_at`	  | datetime	  | not null                  |
 | `updated_at`	  | datetime	  | not null                  |
 
