@@ -1,7 +1,7 @@
 Welcome to the Disneygram wiki!
 
 # Disneygram Design Documents
-[Disneygram Live](https://github.com/stantraub/Disneygram/wiki)
+[Disneygram Live](https://disneygram.herokuapp.com/#/)
 
 * [Backend Routes](https://github.com/stantraub/Disneygram/wiki/Backend-Routes)
 * [Frontend Routes and Components](https://github.com/stantraub/Disneygram/wiki/Frontend-Routes)
